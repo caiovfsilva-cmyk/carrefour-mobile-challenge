@@ -1,0 +1,167 @@
+[90m2026-07-30T21:27:25.281Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Exit handlers registered
+[90m2026-07-30T21:27:25.281Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m BrowserStack service started with id: 4493b487-91ad-4eac-8a74-0896d39042c3
+[90m2026-07-30T21:27:25.288Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Sending SDK event with data {
+  userName: '[REDACTED]',
+  accessKey: '[REDACTED]',
+  event_type: 'SDKTestAttempted',
+  detectedFramework: 'WebdriverIO-mocha',
+  event_properties: {
+    language_framework: 'WebdriverIO_mocha',
+    referrer: 'WebdriverIO-mocha/8.49.2',
+    language: 'WebdriverIO',
+    languageVersion: 'v20.20.2',
+    buildName: 'native-demo-app - suíte completa',
+    buildIdentifier: 'undefined',
+    sdkRunId: '4493b487-91ad-4eac-8a74-0896d39042c3',
+    os: 'Windows_NT',
+    hostname: 'Caio',
+    productMap: {
+      observability: false,
+      accessibility: false,
+      percy: false,
+      automate: false,
+      app_automate: true
+    },
+    product: [ 'app-automate' ],
+    framework: 'mocha',
+    isCLIEnabled: false
+  }
+}
+[90m2026-07-30T21:27:26.875Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Funnel event success
+[90m2026-07-30T21:27:26.877Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m startMain: Starting main process
+[90m2026-07-30T21:27:26.878Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Configuring Cli path.
+[90m2026-07-30T21:27:26.878Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m File C:\Users\caiov\.browserstack already exist
+[90m2026-07-30T21:27:26.879Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Current CLI Path Found: 
+[90m2026-07-30T21:27:27.165Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m response {"success":true,"current_cli_version":"0","updated_cli_version":"1.45.0","url":"https://sdk-assets.browserstack.com/binary-win-x64-1.45.0.zip"}
+[90m2026-07-30T21:27:27.165Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Need to update binary, current binary version: 0
+[90m2026-07-30T21:27:27.165Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Downloading SDK binary from: https://sdk-assets.browserstack.com/binary-win-x64-1.45.0.zip
+[90m2026-07-30T21:27:57.468Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Resolved binary path: C:\Users\caiov\.browserstack\cli/binary-win-x64.exe
+[90m2026-07-30T21:28:00.160Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Is CLI running false
+[90m2026-07-30T21:27:57.468Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m spawning command='C:\Users\caiov\.browserstack\cli/binary-win-x64.exe,sdk'
+[90m2026-07-30T21:28:00.158Z[39m [31mERROR[39m [97m@wdio/browserstack-service[39m bootstrap: failed to bootstrap Error: spawn UNKNOWN
+    at ChildProcess.spawn (node:internal/child_process:420:11)
+    at spawn (node:child_process:762:9)
+    at BrowserstackCLI.start (file:///C:/carrefour-mobile-challenge/node_modules/@wdio/browserstack-service/build/cli/index.js:235:24)
+    at async BrowserstackCLI.startMain (file:///C:/carrefour-mobile-challenge/node_modules/@wdio/browserstack-service/build/cli/index.js:98:9)
+    at async BrowserstackCLI.bootstrap (file:///C:/carrefour-mobile-challenge/node_modules/@wdio/browserstack-service/build/cli/index.js:83:13)
+    at async BrowserstackLauncherService.onPrepare (file:///C:/carrefour-mobile-challenge/node_modules/@wdio/browserstack-service/build/launcher.js:238:17)
+[90m2026-07-30T21:28:00.159Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m stop: CLI stop triggered
+[90m2026-07-30T21:28:00.159Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Unconfiguring modules
+[90m2026-07-30T21:28:00.161Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Using app: bs://5b9a76af33dd0f2a7cae3ee41ff85649aaf2fc90
+[90m2026-07-30T21:28:00.163Z[39m [33mWARN[39m [97m@wdio/browserstack-service[39m Accessibility Automation will run only on Chrome browsers.
+[90m2026-07-30T21:28:00.163Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m browserstackLocal is not enabled - skipping...
+[90m2026-07-30T21:28:01.337Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m startMain: Starting main process
+[90m2026-07-30T21:28:01.338Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Configuring Cli path.
+[90m2026-07-30T21:28:01.338Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m File C:\Users\caiov\.browserstack already exist
+[90m2026-07-30T21:28:01.340Z[39m [31mERROR[39m [97m@wdio/browserstack-service[39m Error while reading CLI path: Error: UNKNOWN: unknown error, stat 'C:\Users\caiov\.browserstack\cli\binary-win-x64.exe'
+    at Object.statSync (node:fs:1681:25)
+    at file:///C:/carrefour-mobile-challenge/node_modules/@wdio/browserstack-service/build/cli/cliUtils.js:235:42
+    at Array.filter (<anonymous>)
+    at CLIUtils.getExistingCliPath (file:///C:/carrefour-mobile-challenge/node_modules/@wdio/browserstack-service/build/cli/cliUtils.js:235:18)
+    at CLIUtils.setupCliPath (file:///C:/carrefour-mobile-challenge/node_modules/@wdio/browserstack-service/build/cli/cliUtils.js:131:42)
+    at BrowserstackCLI.getCliBinPath (file:///C:/carrefour-mobile-challenge/node_modules/@wdio/browserstack-service/build/cli/index.js:397:52)
+    at BrowserstackCLI.start (file:///C:/carrefour-mobile-challenge/node_modules/@wdio/browserstack-service/build/cli/index.js:231:45)
+    at BrowserstackCLI.startMain (file:///C:/carrefour-mobile-challenge/node_modules/@wdio/browserstack-service/build/cli/index.js:98:20)
+    at BrowserstackCLI.bootstrap (file:///C:/carrefour-mobile-challenge/node_modules/@wdio/browserstack-service/build/cli/index.js:83:24)
+    at BrowserstackService.beforeSession (file:///C:/carrefour-mobile-challenge/node_modules/@wdio/browserstack-service/build/service.js:116:53) {
+  errno: -4094,
+  code: 'UNKNOWN',
+  syscall: 'stat',
+  path: 'C:\\Users\\caiov\\.browserstack\\cli\\binary-win-x64.exe'
+}
+[90m2026-07-30T21:28:01.341Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Current CLI Path Found: 
+[90m2026-07-30T21:28:02.091Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m response {"success":true,"current_cli_version":"0","updated_cli_version":"1.45.0","url":"https://sdk-assets.browserstack.com/binary-win-x64-1.45.0.zip"}
+[90m2026-07-30T21:28:02.091Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Need to update binary, current binary version: 0
+[90m2026-07-30T21:28:02.091Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Downloading SDK binary from: https://sdk-assets.browserstack.com/binary-win-x64-1.45.0.zip
+[90m2026-07-30T21:28:55.942Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Resolved binary path: C:\Users\caiov\.browserstack\cli/binary-win-x64.exe
+[90m2026-07-30T21:28:55.942Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m spawning command='C:\Users\caiov\.browserstack\cli/binary-win-x64.exe,sdk'
+[90m2026-07-30T21:28:57.707Z[39m [31mERROR[39m [97m@wdio/browserstack-service[39m bootstrap: failed to bootstrap Error: spawn UNKNOWN
+    at ChildProcess.spawn (node:internal/child_process:420:11)
+    at spawn (node:child_process:762:9)
+    at BrowserstackCLI.start (file:///C:/carrefour-mobile-challenge/node_modules/@wdio/browserstack-service/build/cli/index.js:235:24)
+    at async BrowserstackCLI.startMain (file:///C:/carrefour-mobile-challenge/node_modules/@wdio/browserstack-service/build/cli/index.js:98:9)
+    at async BrowserstackCLI.bootstrap (file:///C:/carrefour-mobile-challenge/node_modules/@wdio/browserstack-service/build/cli/index.js:83:13)
+    at async BrowserstackService.beforeSession (file:///C:/carrefour-mobile-challenge/node_modules/@wdio/browserstack-service/build/service.js:116:17)
+[90m2026-07-30T21:28:57.710Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m stop: CLI stop triggered
+[90m2026-07-30T21:28:57.710Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Unconfiguring modules
+[90m2026-07-30T21:28:57.716Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Device allocation tracking started - waiting for WebDriverIO to create remote session
+[90m2026-07-30T21:29:21.347Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Device allocation tracking ended - remote session created successfully
+[90m2026-07-30T21:29:21.348Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Requesting Browserstack session URL at https://api-cloud.browserstack.com/app-automate/sessions/fa604cefc0e525aec8de4e145e6a294996a6fa12.json
+[90m2026-07-30T21:29:22.461Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m 13.0 session: https://app-automate.browserstack.com/builds/8531e3eee2a5555fc2121816a87a7b40eff066c9/sessions/fa604cefc0e525aec8de4e145e6a294996a6fa12
+[90m2026-07-30T21:29:22.465Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Update job with sessionId fa604cefc0e525aec8de4e145e6a294996a6fa12
+[90m2026-07-30T21:29:22.465Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Updating Browserstack session at https://api-cloud.browserstack.com/app-automate/sessions/fa604cefc0e525aec8de4e145e6a294996a6fa12.json with request body: 
+[90m2026-07-30T21:29:26.664Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Update job with sessionId fa604cefc0e525aec8de4e145e6a294996a6fa12
+[90m2026-07-30T21:29:26.664Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Updating Browserstack session at https://api-cloud.browserstack.com/app-automate/sessions/fa604cefc0e525aec8de4e145e6a294996a6fa12.json with request body: 
+[90m2026-07-30T21:29:35.574Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Accessibility after test hook. Before sending test stop event
+[90m2026-07-30T21:29:38.539Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Update job with sessionId fa604cefc0e525aec8de4e145e6a294996a6fa12
+[90m2026-07-30T21:29:38.539Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Updating Browserstack session at https://api-cloud.browserstack.com/app-automate/sessions/fa604cefc0e525aec8de4e145e6a294996a6fa12.json with request body: 
+[90m2026-07-30T21:29:46.217Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Accessibility after test hook. Before sending test stop event
+[90m2026-07-30T21:29:48.985Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Update job with sessionId fa604cefc0e525aec8de4e145e6a294996a6fa12
+[90m2026-07-30T21:29:48.985Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Updating Browserstack session at https://api-cloud.browserstack.com/app-automate/sessions/fa604cefc0e525aec8de4e145e6a294996a6fa12.json with request body: 
+[90m2026-07-30T21:29:57.278Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Accessibility after test hook. Before sending test stop event
+[90m2026-07-30T21:30:00.145Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Update job with sessionId fa604cefc0e525aec8de4e145e6a294996a6fa12
+[90m2026-07-30T21:30:00.145Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Updating Browserstack session at https://api-cloud.browserstack.com/app-automate/sessions/fa604cefc0e525aec8de4e145e6a294996a6fa12.json with request body: 
+[90m2026-07-30T21:30:13.051Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Accessibility after test hook. Before sending test stop event
+[90m2026-07-30T21:30:16.630Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Update job with sessionId fa604cefc0e525aec8de4e145e6a294996a6fa12
+[90m2026-07-30T21:30:16.630Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Updating Browserstack session at https://api-cloud.browserstack.com/app-automate/sessions/fa604cefc0e525aec8de4e145e6a294996a6fa12.json with request body: 
+[90m2026-07-30T21:30:33.347Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Accessibility after test hook. Before sending test stop event
+[90m2026-07-30T21:30:36.092Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Update job with sessionId fa604cefc0e525aec8de4e145e6a294996a6fa12
+[90m2026-07-30T21:30:36.093Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Updating Browserstack session at https://api-cloud.browserstack.com/app-automate/sessions/fa604cefc0e525aec8de4e145e6a294996a6fa12.json with request body: 
+[90m2026-07-30T21:30:46.948Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Accessibility after test hook. Before sending test stop event
+[90m2026-07-30T21:30:49.713Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Update job with sessionId fa604cefc0e525aec8de4e145e6a294996a6fa12
+[90m2026-07-30T21:30:49.713Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Updating Browserstack session at https://api-cloud.browserstack.com/app-automate/sessions/fa604cefc0e525aec8de4e145e6a294996a6fa12.json with request body: 
+[90m2026-07-30T21:30:57.700Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Accessibility after test hook. Before sending test stop event
+[90m2026-07-30T21:31:01.077Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Update job with sessionId fa604cefc0e525aec8de4e145e6a294996a6fa12
+[90m2026-07-30T21:31:01.077Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Updating Browserstack session at https://api-cloud.browserstack.com/app-automate/sessions/fa604cefc0e525aec8de4e145e6a294996a6fa12.json with request body: 
+[90m2026-07-30T21:31:09.269Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Accessibility after test hook. Before sending test stop event
+[90m2026-07-30T21:31:09.273Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Setting session status to passed for sessionId fa604cefc0e525aec8de4e145e6a294996a6fa12, failure reason: undefined
+[90m2026-07-30T21:31:09.273Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Update job with sessionId fa604cefc0e525aec8de4e145e6a294996a6fa12
+[90m2026-07-30T21:31:09.273Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Updating Browserstack session at https://api-cloud.browserstack.com/app-automate/sessions/fa604cefc0e525aec8de4e145e6a294996a6fa12.json with request body: 
+[90m2026-07-30T21:31:10.599Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m teardown started
+[90m2026-07-30T21:31:10.599Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m teardown ended
+[90m2026-07-30T21:31:11.546Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Inside OnComplete hook..
+[90m2026-07-30T21:31:11.546Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Sending stop launch event
+[90m2026-07-30T21:31:11.546Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m BrowserStack service run ended for id: 4493b487-91ad-4eac-8a74-0896d39042c3 testhub id: undefined
+[90m2026-07-30T21:31:11.547Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Reading worker file worker-data-18344.json
+[90m2026-07-30T21:31:11.548Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Sending SDK event with data {
+  userName: '[REDACTED]',
+  accessKey: '[REDACTED]',
+  event_type: 'SDKTestSuccessful',
+  detectedFramework: 'WebdriverIO-mocha',
+  event_properties: {
+    language_framework: 'WebdriverIO_mocha',
+    referrer: 'WebdriverIO-mocha/8.49.2',
+    language: 'WebdriverIO',
+    languageVersion: 'v20.20.2',
+    buildName: 'native-demo-app - suíte completa',
+    buildIdentifier: 'undefined',
+    sdkRunId: '4493b487-91ad-4eac-8a74-0896d39042c3',
+    os: 'Windows_NT',
+    hostname: 'Caio',
+    productMap: {
+      observability: false,
+      accessibility: false,
+      percy: false,
+      automate: false,
+      app_automate: true
+    },
+    product: [ 'app-automate' ],
+    framework: 'mocha',
+    isCLIEnabled: false,
+    productUsage: {
+      testObservability: { enabled: false, manuallySet: true, buildHashedId: undefined }
+    },
+    isPercyAutoEnabled: false,
+    percyBuildId: undefined
+  }
+}
+[90m2026-07-30T21:31:12.545Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Funnel event success
+[90m2026-07-30T21:31:12.545Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m If facing any issues, please contact BrowserStack support with the Build Run Id - 0736df9d-cf78-425e-99ba-5cc33a6efaeb
+[90m2026-07-30T21:31:12.546Z[39m [31mERROR[39m [97m@wdio/browserstack-service[39m Error while uploading logs: ENOENT: no such file or directory, copyfile 'C:\carrefour-mobile-challenge\logs\bstack-wdio-service.log' -> 'C:\tmp\bstack-wdio-service.log'
+[90m2026-07-30T21:31:12.547Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Response - null
+2026-07-30T21:31:13.127Z DEBUG @wdio/browserstack-service Uploading SDK logs from cleanup for 4493b487-91ad-4eac-8a74-0896d39042c3
+2026-07-30T21:31:13.128Z ERROR @wdio/browserstack-service Error while uploading logs: ENOENT: no such file or directory, copyfile 'C:\carrefour-mobile-challenge\logs\bstack-wdio-service.log' -> 'C:\tmp\bstack-wdio-service.log'
+2026-07-30T21:31:13.130Z DEBUG @wdio/browserstack-service [Performance Upload] Starting upload for worker 38452
+2026-07-30T21:31:13.132Z DEBUG @wdio/browserstack-service [Performance Upload] Total events from files: 54
+2026-07-30T21:31:14.492Z DEBUG @wdio/browserstack-service [Performance Upload] Successfully uploaded to EDS: Bravo
+2026-07-30T21:31:14.494Z DEBUG @wdio/browserstack-service [Performance Upload] Cleaned up 2 temporary report files

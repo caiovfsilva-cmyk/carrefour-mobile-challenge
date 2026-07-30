@@ -1,0 +1,4 @@
+cenario,username,password,resultadoEsperado
+credenciais válidas,test@webdriver.io,Test1234!,sucesso
+senha incorreta,test@webdriver.io,SenhaErrada123!,erro
+e-mail em formato inválido,usuario-invalido,Test1234!,erro

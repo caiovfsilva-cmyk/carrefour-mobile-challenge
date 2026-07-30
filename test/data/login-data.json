@@ -1,0 +1,20 @@
+[
+  {
+    "cenario": "credenciais válidas",
+    "username": "test@webdriver.io",
+    "password": "Test1234!",
+    "resultadoEsperado": "sucesso"
+  },
+{
+    "cenario": "senha muito curta",
+    "username": "test@webdriver.io",
+    "password": "123",
+    "resultadoEsperado": "erro"
+  },
+  {
+    "cenario": "e-mail em formato inválido",
+    "username": "usuario-invalido",
+    "password": "Test1234!",
+    "resultadoEsperado": "erro"
+  }
+]

@@ -1,0 +1,7 @@
+node_modules/
+apps/*.apk
+apps/*.ipa
+apps/*.app
+apps/*.zip
+reports/
+.env

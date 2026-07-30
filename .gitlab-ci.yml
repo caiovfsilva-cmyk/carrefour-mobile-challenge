@@ -1,0 +1,22 @@
+stages:
+  - test
+
+mobile-tests-browserstack:
+  stage: test
+  image: node:20
+  variables:
+    BROWSERSTACK_USERNAME: $BROWSERSTACK_USERNAME
+    BROWSERSTACK_ACCESS_KEY: $BROWSERSTACK_ACCESS_KEY
+    BROWSERSTACK_APP_ID: $BROWSERSTACK_APP_ID
+  before_script:
+    - npm ci
+  script:
+    - npm run test:browserstack
+    - npm run report:generate
+  artifacts:
+    when: always
+    paths:
+      - reports/
+    expire_in: 15 days
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "push" || $CI_PIPELINE_SOURCE == "merge_request_event"'
